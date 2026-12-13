@@ -26,6 +26,9 @@ A MiSTer FPGA core for Konami's Lethal Enforcers (GX191) arcade hardware (MAME's
 
 ## History
 
+**`Arcade-LethalEnforcers_20261212.rbf`**
+* MiSTer framework (`sys/`) updated to the current template: `hps_io`'s analog triggers and optional force feedback, the triple-buffered `arcade_video` fix, registered analog audio pins. No core changes
+
 **`Arcade-LethalEnforcers_20261019.rbf`**
 * First release
 
